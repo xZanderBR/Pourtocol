@@ -1,0 +1,15 @@
+{"version": "before", "clients": 1, "interval": 0.5, "seconds": 20.0, "polls": 38, "errors": 0, "requests": 38, "connections": 38, "lookups": 38, "lat_p50_ms": 27.1, "lat_p95_ms": 27.9}
+{"version": "after", "clients": 1, "interval": 0.5, "seconds": 20.0, "polls": 38, "errors": 0, "requests": 38, "connections": 1, "lookups": 1, "lat_p50_ms": 26.3, "lat_p95_ms": 26.8}
+{"version": "before", "clients": 1, "interval": 2.0, "seconds": 20.0, "polls": 10, "errors": 0, "requests": 10, "connections": 10, "lookups": 10, "lat_p50_ms": 26.9, "lat_p95_ms": 27.5}
+{"version": "before", "clients": 2, "interval": 0.5, "seconds": 20.0, "polls": 76, "errors": 0, "requests": 76, "connections": 76, "lookups": 76, "lat_p50_ms": 26.9, "lat_p95_ms": 27.4}
+{"version": "after", "clients": 2, "interval": 0.5, "seconds": 20.0, "polls": 76, "errors": 0, "requests": 76, "connections": 1, "lookups": 1, "lat_p50_ms": 26.3, "lat_p95_ms": 26.5}
+{"version": "before", "clients": 2, "interval": 2.0, "seconds": 20.0, "polls": 20, "errors": 0, "requests": 20, "connections": 20, "lookups": 20, "lat_p50_ms": 26.7, "lat_p95_ms": 27.1}
+{"version": "before", "clients": 3, "interval": 0.5, "seconds": 20.0, "polls": 114, "errors": 0, "requests": 114, "connections": 114, "lookups": 114, "lat_p50_ms": 26.8, "lat_p95_ms": 27.3}
+{"version": "after", "clients": 3, "interval": 0.5, "seconds": 20.0, "polls": 114, "errors": 0, "requests": 76, "connections": 1, "lookups": 1, "lat_p50_ms": 26.3, "lat_p95_ms": 26.8}
+{"version": "before", "clients": 3, "interval": 2.0, "seconds": 20.0, "polls": 30, "errors": 0, "requests": 30, "connections": 30, "lookups": 30, "lat_p50_ms": 27.2, "lat_p95_ms": 28.1}
+{"version": "before", "clients": 5, "interval": 0.5, "seconds": 20.0, "polls": 190, "errors": 0, "requests": 190, "connections": 190, "lookups": 190, "lat_p50_ms": 27.0, "lat_p95_ms": 27.7}
+{"version": "after", "clients": 5, "interval": 0.5, "seconds": 20.0, "polls": 190, "errors": 0, "requests": 76, "connections": 1, "lookups": 1, "lat_p50_ms": 26.3, "lat_p95_ms": 26.5}
+{"version": "before", "clients": 5, "interval": 2.0, "seconds": 20.0, "polls": 50, "errors": 0, "requests": 50, "connections": 50, "lookups": 50, "lat_p50_ms": 27.0, "lat_p95_ms": 27.4}
+{"version": "before", "clients": 10, "interval": 0.5, "seconds": 20.0, "polls": 378, "errors": 0, "requests": 378, "connections": 378, "lookups": 378, "lat_p50_ms": 27.1, "lat_p95_ms": 32.8}
+{"version": "after", "clients": 10, "interval": 0.5, "seconds": 20.0, "polls": 378, "errors": 0, "requests": 77, "connections": 1, "lookups": 1, "lat_p50_ms": 26.2, "lat_p95_ms": 32.6}
+{"version": "before", "clients": 10, "interval": 2.0, "seconds": 20.0, "polls": 99, "errors": 0, "requests": 99, "connections": 99, "lookups": 99, "lat_p50_ms": 26.9, "lat_p95_ms": 27.3}

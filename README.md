@@ -81,7 +81,7 @@ Documented in the [firmware README](https://github.com/xZanderBR/Pourtocol-Firmw
 
 ## Performance Notes
 
-The Flask layer keeps a single resolved IP for the ESP32 (one mDNS lookup instead of one per request) and reuses a `requests.Session` for HTTP keep-alive. A short-lived (150 ms) status cache with a single-flight lock means N browser tabs polling every 500 ms still produce only ~6 device round-trips per second total, not 2N.
+The Flask layer keeps a single resolved IP for the ESP32 (one mDNS lookup instead of one per request) and reuses a `requests.Session` for HTTP keep-alive. A short-lived (150 ms) status cache with a single-flight lock means N browser tabs polling every 500 ms share device requests instead of making 2N per second. Measured against the previous commit with [`backend/bench`](backend/bench/README.md): with 5 tabs, round trips to the device (requests plus TCP handshakes) drop about 80%, and device requests stay under 4 per second however many tabs poll.
 
 ## Data Schema (SQLite)
 
